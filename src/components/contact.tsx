@@ -3,7 +3,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import Button from "./Button";
 import { IoLogoGithub, IoLogoLinkedin, IoLogoWhatsapp, IoLogoInstagram } from "react-icons/io5";
-import { FaYoutube } from "react-icons/fa6";
+import { FaYoutube, FaXTwitter } from "react-icons/fa6";
 import { PiReadCvLogo } from "react-icons/pi";
 import { SiFiverr } from "react-icons/si";
 import { SiCalendly } from "react-icons/si";
@@ -39,6 +39,11 @@ const socials = [
         name: "Instagram",
         href: "https://www.instagram.com/chouglesafdar22?igsh=cnY5cG0yY3gzZngz",
         icon: <IoLogoInstagram />
+    },
+    {
+        name: "X",
+        href: "https://www.x.com/ChougleSafdar22",
+        icon: <FaXTwitter />
     }
 ];
 
@@ -122,7 +127,7 @@ export default function ContactSection() {
                                 </p>
 
                                 <h3 className="mt-1.5 text-base md:text-lg xl:text-xl merriweather-medium">
-                                    Mumbai, India
+                                    Chiplun, Maharashtra, India
                                 </h3>
                             </div>
 

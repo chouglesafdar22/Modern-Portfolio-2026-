@@ -60,7 +60,13 @@ export default function AboutSection() {
                                     <SocailCardLink
                                         href={"https://www.youtube.com/@chouglesafdar"}
                                         name={"Youtube"}
-                                        para={"Sharing my developer journey"}
+                                        para={"Sharing my developer journey & experience"}
+                                    />
+
+                                    <SocailCardLink
+                                        href={"https://www.instagram.com/chouglesafdar22?igsh=cnY5cG0yY3gzZngz"}
+                                        name={"Instagram"}
+                                        para={"Sharing my developer journey & experience"}
                                     />
 
                                     <SocailCardLink
@@ -79,6 +85,12 @@ export default function AboutSection() {
                                         href={"https://www.fiverr.com/safdarchougle/"}
                                         name={"Fiverr"}
                                         para={"Available for freelance work"}
+                                    />
+
+                                    <SocailCardLink
+                                        href={"https://www.x.com/ChougleSafdar22"}
+                                        name={"X"}
+                                        para={"Professional network"}
                                     />
                                 </div>
                             </div>

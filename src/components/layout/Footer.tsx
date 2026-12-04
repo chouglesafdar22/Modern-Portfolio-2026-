@@ -31,6 +31,10 @@ const socials = [
     {
         name: "Instagram",
         href: "https://www.instagram.com/chouglesafdar22?igsh=cnY5cG0yY3gzZngz"
+    },
+    {
+        name: "X",
+        href: "https://www.x.com/ChougleSafdar22"
     }
 ];
 
@@ -49,7 +53,7 @@ export default function Footer() {
                         </h3>
 
                         <p className="mt-2.5 text-lg md:text-xl xl:text-2xl merriweather-medium text-[#F2F3FF]/70">
-                            Full-Stack Developer
+                            Full-Stack Engineer
                         </p>
                     </div>
 
