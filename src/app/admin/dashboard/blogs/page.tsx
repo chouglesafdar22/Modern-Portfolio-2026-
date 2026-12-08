@@ -89,7 +89,7 @@ export default async function AdminBlogPage() {
                                     </Link>
 
                                     <Link
-                                        href={`/admin/dashboard/blogs/${blog._id}`}
+                                        href={`/admin/dashboard/blogs/${blog._id}/edit`}
                                         className="rounded-lg border merriweather-regular border-white/10 px-3 py-2 text-xs text-[#F2F3FF]/60 transition hover:bg-white/5 hover:text-[#F2F3FF]"
                                     >
                                         Edit

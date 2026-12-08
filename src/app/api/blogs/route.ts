@@ -60,7 +60,8 @@ export async function POST(request: Request) {
             youtubeUrl,
             githubUrl,
             linkedinUrl,
-            otherLinks,
+            instagramUrl,
+            xUrl,
             readingTime,
         } = body;
 
@@ -112,7 +113,8 @@ export async function POST(request: Request) {
             youtubeUrl: youtubeUrl || undefined,
             githubUrl: githubUrl || undefined,
             linkedinUrl: linkedinUrl || undefined,
-            otherLinks: otherLinks || [],
+            instagramUrl: instagramUrl || undefined,
+            xUrl: xUrl || undefined,
             readingTime: readingTime || 1,
         });
 

@@ -124,10 +124,10 @@ export default async function IndividualBlogPage({
                     />
                 </div>
 
-                {(blog.youtubeUrl || blog.githubUrl || blog.linkedinUrl) && (
+                {(blog.youtubeUrl || blog.githubUrl || blog.linkedinUrl || blog.instagramUrl || blog.xUrl) && (
                     <div className="mt-12 border-t border-white/10 pt-8">
                         <h2 className="text-xl font-semibold">
-                            Related Links
+                            Explore
                         </h2>
 
                         <div className="mt-4 flex flex-wrap gap-3">
@@ -164,17 +164,27 @@ export default async function IndividualBlogPage({
                                 </a>
                             )}
 
-                            {blog.otherLinks?.map((link) => (
+                            {blog.instagramUrl && (
                                 <a
-                                    key={link.url}
-                                    href={link.url}
+                                    href={blog.instagramUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="rounded-lg border border-white/10 bg-white/3 px-4 py-2 text-sm text-[#F2F3FF]/70 transition hover:border-indigo-500/40 hover:text-indigo-400"
                                 >
-                                    {link.title} →
+                                    Instagram →
                                 </a>
-                            ))}
+                            )}
+
+                            {blog.xUrl && (
+                                <a
+                                    href={blog.xUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="rounded-lg border border-white/10 bg-white/3 px-4 py-2 text-sm text-[#F2F3FF]/70 transition hover:border-indigo-500/40 hover:text-indigo-400"
+                                >
+                                    x →
+                                </a>
+                            )}
                         </div>
                     </div>
                 )}

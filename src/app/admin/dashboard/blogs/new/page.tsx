@@ -24,9 +24,11 @@ export default function NewBlogPage() {
         author: "Safdar Chougle",
         status: "draft",
         readingTime: "5",
-        youtubeUrl: "",
+        youtubeUrl: "https://www.youtube.com/@chouglesafdar",
         githubUrl: "",
-        linkedinUrl: "",
+        linkedinUrl: "https://www.linkedin.com/in/safdar-chougle",
+        instagramUrl: "https://www.instagram.com/chouglesafdar22?igsh=cnY5cG0yY3gzZngz",
+        xUrl: "https://www.x.com/ChougleSafdar22",
     });
 
     const handleChange = (
@@ -570,6 +572,46 @@ export default function NewBlogPage() {
                                 className="w-full rounded-xl border border-white/10 bg-[#121212] px-4 py-3 text-sm outline-none transition placeholder:text-[#F2F3FF]/30 focus:border-indigo-500"
                             />
                         </div>
+
+                        {/* Instagram */}
+                        <div>
+                            <label
+                                htmlFor="instagramUrl"
+                                className="mb-2 block text-sm merriweather-regular text-[#F2F3FF]/70"
+                            >
+                                Instagram URL
+                            </label>
+
+                            <input
+                                id="instagramUrl"
+                                name="instagramUrl"
+                                type="url"
+                                value={form.instagramUrl}
+                                onChange={handleChange}
+                                placeholder="https://instagram.com/..."
+                                className="w-full rounded-xl border border-white/10 bg-[#121212] px-4 py-3 text-sm outline-none transition placeholder:text-[#F2F3FF]/30 focus:border-indigo-500"
+                            />
+                        </div>
+                    </div>
+
+                    {/* X */}
+                    <div>
+                        <label
+                            htmlFor="xUrl"
+                            className="mb-2 block text-sm merriweather-regular text-[#F2F3FF]/70"
+                        >
+                            X URL
+                        </label>
+
+                        <input
+                            id="xUrl"
+                            name="xUrl"
+                            type="url"
+                            value={form.xUrl}
+                            onChange={handleChange}
+                            placeholder="https://x.com/..."
+                            className="w-full rounded-xl border border-white/10 bg-[#121212] px-4 py-3 text-sm outline-none transition placeholder:text-[#F2F3FF]/30 focus:border-indigo-500"
+                        />
                     </div>
                 </section>
 

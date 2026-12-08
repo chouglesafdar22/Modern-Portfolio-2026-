@@ -21,10 +21,8 @@ export interface IBlog extends Document {
     youtubeUrl?: string;
     githubUrl?: string;
     linkedinUrl?: string;
-    otherLinks: {
-        title: string;
-        url: string;
-    }[];
+    instagramUrl?: string;
+    xUrl?: string;
 
     readingTime: number;
 
@@ -63,7 +61,7 @@ const BlogSchema = new Schema<IBlog>(
 
         coverImage: {
             type: String,
-            default:[],
+            default: [],
         },
 
         category: {
@@ -108,20 +106,14 @@ const BlogSchema = new Schema<IBlog>(
             trim: true,
         },
 
-        otherLinks: {
-            type: [
-                {
-                    title: {
-                        type: String,
-                        required: true,
-                    },
-                    url: {
-                        type: String,
-                        required: true,
-                    },
-                },
-            ],
-            default: [],
+        instagramUrl: {
+            type: String,
+            trim: true,
+        },
+
+        xUrl: {
+            type: String,
+            trim: true
         },
 
         readingTime: {
