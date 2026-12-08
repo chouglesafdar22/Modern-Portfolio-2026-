@@ -182,7 +182,7 @@ export default async function IndividualBlogPage({
                                     rel="noopener noreferrer"
                                     className="rounded-lg border border-white/10 bg-white/3 px-4 py-2 text-sm text-[#F2F3FF]/70 transition hover:border-indigo-500/40 hover:text-indigo-400"
                                 >
-                                    x →
+                                    X →
                                 </a>
                             )}
                         </div>
