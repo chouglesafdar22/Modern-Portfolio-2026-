@@ -36,6 +36,7 @@ export async function generateMetadata({
         const title = blog.title;
         const description =
             blog.excerpt || "Read the latest article by Safdar Chougle.";
+        const seo = blog.tags ?? []
 
         const baseUrl =
             process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
@@ -47,6 +48,7 @@ export async function generateMetadata({
         return {
             title: `${title} | Safdar Chougle`,
             description,
+            keywords: `${seo}`,
 
             alternates: {
                 canonical: url,

@@ -48,7 +48,16 @@ export const metadata: Metadata = {
     "Saas",
     "Businesses",
     "Startups",
-    "Full-Stack Engineer"
+    "Full-Stack Engineer",
+    "chouglesafdar",
+    "chouglesafdar22",
+    "Chiplun Best Developers",
+    "Chiplun Best Developer",
+    "Ratnagiri Best Developers",
+    "Ratnagiri Best Developer",
+    "Full-Stack Engineer",
+    "AI-Powered Developer",
+    "AI-Powered Engineer"
   ],
   authors: [
     {
