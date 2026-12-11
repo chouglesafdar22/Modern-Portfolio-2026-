@@ -92,7 +92,7 @@ export default function ContactSection() {
                             text={"Schedule A call"}
                             icon={<SiCalendly />}
                             reverse
-                            href={"https://calendly.com/chouglesafdar22/30min"}
+                            href={"https://calendly.com/chouglesafdar22/15-minute-meeting"}
                             contentClassName="xl:text-xl md:text-lg text-base md:py-3 py-1.5 md:px-6 px-3.5 w-full md:w-auto"
                             className="w-full md:w-auto"
                         />

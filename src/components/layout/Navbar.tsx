@@ -17,7 +17,7 @@ export default function Navbar() {
             </div>
             <Button
                 text="book A Call"
-                href="https://calendly.com/chouglesafdar22/30min"
+                href="https://calendly.com/chouglesafdar22/15-minute-meeting"
                 icon={<SiCalendly />}
                 reverse
                 contentClassName="xl:text-base md:text-sm text-xs md:py-2.5 py-2 md:px-4 px-2.5"
