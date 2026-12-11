@@ -72,7 +72,7 @@ export default function ServicesSection() {
                         </h2>
 
                         <p className="mt-2 xl:text-lg md:text-base text-sm merriweather-medium text-[#F2F3FF]/70 wrap-break-word">
-                            Helping startups and businesses turn ideas and challenges into modern websites, web applications, mobile apps, SaaS products, and AI-powered solutions.
+                            Helping startups and businesses turn ideas and challenges into modern websites, web applications, mobile apps, SaaS products, Softwares and AI-powered solutions.
                         </p>
                     </div>
 

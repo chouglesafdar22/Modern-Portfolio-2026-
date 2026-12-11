@@ -153,7 +153,7 @@ export default function SkillsSection() {
 
                         <p className="mt-2.5 wrap-break-word text-sm md:text-base xl:text-lg merriweather-medium text-[#F2F3FF]/70">
                             Technologies and tools I use to build modern,
-                            scalable and responsive web applications.
+                            scalable and responsive applications.
                         </p>
                     </div>
 
