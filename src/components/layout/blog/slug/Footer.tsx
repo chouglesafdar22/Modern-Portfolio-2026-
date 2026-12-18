@@ -81,31 +81,6 @@ export default function Footer() {
                         </p>
                     </div>
 
-                    <div>
-                        <h4 className="text-lg md:text-xl xl:text-2xl merriweather-medium">
-                            Pages
-                        </h4>
-
-                        <ul className="mt-2.5 space-y-1.5">
-                            <li>
-                                <Link
-                                    href="/"
-                                    className="text-[#F2F3FF]/70 transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg"
-                                >
-                                    Home
-                                </Link>
-                            </li>
-                            <li>
-                                <Link
-                                    href="/blog"
-                                    className="text-[#F2F3FF]/70 transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg"
-                                >
-                                    Blog
-                                </Link>
-                            </li>
-                        </ul>
-                    </div>
-
                     {blogs.length !== 0 && (
                         <div>
                             <h4 className="text-lg md:text-xl xl:text-2xl merriweather-medium">
@@ -145,7 +120,7 @@ export default function Footer() {
                                     <button
                                         type="button"
                                         onClick={() => setShowMore((prev) => !prev)}
-                                        className="mt-3 text-sm merriweather-medium text-indigo-400 transition hover:text-indigo-300"
+                                        className="mt-3 text-sm merriweather-medium text-indigo-400 transition hover:text-indigo-300 cursor-pointer"
                                     >
                                         {showMore ? "Show less ↑" : "More ↓"}
                                     </button>
@@ -153,6 +128,31 @@ export default function Footer() {
                             )}
                         </div>
                     )}
+
+                    <div>
+                        <h4 className="text-lg md:text-xl xl:text-2xl merriweather-medium">
+                            Pages
+                        </h4>
+
+                        <ul className="mt-2.5 space-y-1.5">
+                            <li>
+                                <Link
+                                    href="/"
+                                    className="text-[#F2F3FF]/70 transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg"
+                                >
+                                    Home
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    href="/blog"
+                                    className="text-[#F2F3FF]/70 transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg"
+                                >
+                                    Blog
+                                </Link>
+                            </li>
+                        </ul>
+                    </div>
 
                     {/* Connect */}
                     <div>
