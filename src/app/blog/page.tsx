@@ -15,7 +15,7 @@ export default async function BlogPage() {
 
     return (
         <>
-            <main className="min-h-screen bg-[#121212] px-5 py-20 text-[#F2F3FF]">
+            <main className="min-h-screen bg-[#1a1a1a] px-5 py-20 text-[#F2F3FF]">
                 <div className="mx-auto max-w-7xl">
                     <Link
                         href="/"

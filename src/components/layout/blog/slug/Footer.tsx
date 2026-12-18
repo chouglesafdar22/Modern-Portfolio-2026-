@@ -1,8 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import Blog from "@/app/models/Blog";
-import { connectToDatabase } from "@/lib/mongodb";
 
 interface Blog {
     _id: string;
@@ -120,7 +118,7 @@ export default function Footer() {
                                         <Link
                                             href={`/blog/${blog.slug}`}
                                             target="_blank"
-                                            className="text-[#F2F3FF]/70 transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg "
+                                            className="text-[#F2F3FF]/70 truncate w-full transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg"
                                         >
                                             {blog.title}
                                         </Link>
@@ -135,7 +133,7 @@ export default function Footer() {
                                                 <li key={blog._id}>
                                                     <Link
                                                         href={`/blog/${blog.slug}`}
-                                                        className="inline-block text-sm md:text-base xl:text-lg merriweather-regular text-[#F2F3FF]/70 transition-all duration-300 hover:translate-x-1 hover:text-indigo-500"
+                                                        className="text-[#F2F3FF]/70 truncate w-full transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg"
                                                     >
                                                         {blog.title}
                                                     </Link>
