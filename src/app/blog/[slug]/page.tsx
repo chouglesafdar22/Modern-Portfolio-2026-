@@ -8,6 +8,7 @@ import ViewTracker from "@/components/blog/ViewTracker";
 import LikeButton from "@/components/blog/LikeButton";
 import CommentForm from "@/components/blog/CommentForm";
 import Comments from "@/components/blog/Comment";
+import Footer from "@/components/layout/blog/slug/Footer"; 
 
 interface BlogPageProps {
     params: Promise<{
@@ -59,6 +60,7 @@ export default async function IndividualBlogPage({
         : "";
 
     return (
+        <>
         <main className="min-h-screen bg-[#121212] px-5 py-20 text-[#F2F3FF]">
             <ViewTracker blogId={blog._id.toString()} />
             <article className="mx-auto max-w-4xl">
@@ -237,5 +239,7 @@ export default async function IndividualBlogPage({
                 <Comments comments={comments} />
             </article>
         </main>
+        <Footer/>
+        </>
     );
 }
