@@ -101,7 +101,7 @@ export default async function IndividualBlogPage({
                     </p>
                 </header>
 
-                <div className="relative mt-10 aspect-video overflow-hidden rounded-2xl border border-white/10">
+                <div className="relative mt-10 mb-10 aspect-video overflow-hidden rounded-2xl border border-white/10">
                     <Image
                         src={blog.coverImage!}
                         alt={blog.title}
