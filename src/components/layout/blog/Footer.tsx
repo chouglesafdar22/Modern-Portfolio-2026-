@@ -44,7 +44,7 @@ export default function Footer() {
             <div className="mx-auto w-full max-w-7xl px-4 lg:px-10">
 
                 {/* Top */}
-                <div className="grid gap-8 md:gap-12 xl:grid-cols-4 md:grid-cols-2">
+                <div className="grid gap-8 md:gap-12 xl:grid-cols-3 md:grid-cols-2">
 
                     {/* About */}
                     <div>
