@@ -101,7 +101,7 @@ export default async function IndividualBlogPage({
                     </p>
                 </header>
 
-                {/* <div className="relative mt-10 aspect-video overflow-hidden rounded-2xl border border-white/10">
+                <div className="relative mt-10 aspect-video overflow-hidden rounded-2xl border border-white/10">
                     <Image
                         src={blog.coverImage!}
                         alt={blog.title}
@@ -110,14 +110,14 @@ export default async function IndividualBlogPage({
                         className="object-cover"
                         sizes="(max-width: 1024px) 100vw, 896px"
                     />
-                </div> */}
+                </div>
 
                 <div
                     className="blog-content"
                     dangerouslySetInnerHTML={{ __html: blog.content }}
                 />
 
-                <div className="mt-12 flex items-center justify-between border-t border-white/10 pt-8">
+                <div className="mt-10 flex items-center justify-between border-t border-white/10 pt-8">
                     <LikeButton
                         blogId={blog._id.toString()}
                         initialLikes={blog.likes}
@@ -125,7 +125,7 @@ export default async function IndividualBlogPage({
                 </div>
 
                 {(blog.youtubeUrl || blog.githubUrl || blog.linkedinUrl || blog.instagramUrl || blog.xUrl) && (
-                    <div className="mt-12 border-t border-white/10 pt-8">
+                    <div className="mt-10 border-t border-white/10 pt-8">
                         <h2 className="text-xl font-semibold">
                             Explore
                         </h2>
