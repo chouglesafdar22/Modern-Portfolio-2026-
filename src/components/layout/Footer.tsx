@@ -44,7 +44,7 @@ export default function Footer() {
             <div className="mx-auto w-full max-w-7xl px-4 lg:px-10">
 
                 {/* Top */}
-                <div className="grid gap-8 md:gap-12 md:grid-cols-3">
+                <div className="grid gap-8 md:gap-12 xl:grid-cols-4 md:grid-cols-2">
 
                     {/* About */}
                     <div>
@@ -74,6 +74,23 @@ export default function Footer() {
                                     </Link>
                                 </li>
                             ))}
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 className="text-lg md:text-xl xl:text-2xl merriweather-medium">
+                            Pages
+                        </h4>
+
+                        <ul className="mt-2.5 space-y-1.5">
+                                <li>
+                                    <Link
+                                        href="/blog"
+                                        className="text-[#F2F3FF]/70 transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg"
+                                    >
+                                        Blog
+                                    </Link>
+                                </li>
                         </ul>
                     </div>
 
