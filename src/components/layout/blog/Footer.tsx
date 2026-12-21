@@ -1,16 +1,6 @@
 "use client";
 import Link from "next/link";
 
-const quickLinks = [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about-me" },
-    { name: "Skills", href: "#skills" },
-    { name: "Projects", href: "#projects" },
-    { name: "Blogs", href: "#blogs" },
-    { name: "Services", href: "#services" },
-    { name: "Contact", href: "#contact-me" },
-];
-
 const socials = [
     {
         name: "GitHub",
@@ -61,7 +51,7 @@ export default function Footer() {
                         <ul className="mt-2.5 space-y-1.5">
                             <li>
                                 <Link
-                                    href="/blog"
+                                    href="/"
                                     className="text-[#F2F3FF]/70 transition-all duration-300 hover:text-indigo-500 hover:translate-x-1 inline-block text-sm md:text-base merriweather-regular xl:text-lg"
                                 >
                                     Home
