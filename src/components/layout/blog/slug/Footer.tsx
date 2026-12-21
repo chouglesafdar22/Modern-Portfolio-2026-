@@ -22,10 +22,6 @@ const socials = [
         href: "https://youtube.com/@chouglesafdar",
     },
     {
-        name: "Fiverr",
-        href: "https://www.fiverr.com/safdarchougle/",
-    },
-    {
         name: "Instagram",
         href: "https://www.instagram.com/chouglesafdar22?igsh=cnY5cG0yY3gzZngz"
     },
